@@ -1,0 +1,1 @@
+# Aplikacja_Bazo_danowa
